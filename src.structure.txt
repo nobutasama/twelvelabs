@@ -1,0 +1,46 @@
+voice_agent_backend/
+├── app/
+│   ├── __init__.py
+│   ├── main.py                 # FastAPI app entry point
+│   ├── config.py              # Configuration settings
+│   ├── database.py            # Database connection
+│   ├── models/                # SQLAlchemy models
+│   │   ├── __init__.py
+│   │   ├── agent.py
+│   │   ├── conversation.py
+│   │   ├── message.py
+│   │   └── voice_profile.py
+│   ├── schemas/               # Pydantic schemas
+│   │   ├── __init__.py
+│   │   ├── agent.py
+│   │   ├── conversation.py
+│   │   └── message.py
+│   ├── api/                   # API routes
+│   │   ├── __init__.py
+│   │   ├── agents.py
+│   │   ├── conversations.py
+│   │   ├── messages.py
+│   │   ├── audio.py
+│   │   └── websocket.py
+│   ├── services/              # Business logic
+│   │   ├── __init__.py
+│   │   ├── agent_service.py
+│   │   ├── conversation_service.py
+│   │   ├── stt_service.py
+│   │   ├── tts_service.py
+│   │   └── llm_service.py
+│   ├── utils/                 # Utilities
+│   │   ├── __init__.py
+│   │   ├── audio_utils.py
+│   │   ├── auth.py
+│   │   └── helpers.py
+│   └── tests/                 # Test files
+│       ├── __init__.py
+│       ├── test_agents.py
+│       └── test_conversations.py
+├── requirements.txt
+├── docker-compose.yml
+├── Dockerfile
+├── .env
+├── .gitignore
+└── README.md
